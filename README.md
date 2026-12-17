@@ -7,6 +7,8 @@ Informatico dal 1975, educatore, autore. Docente a contratto al Politecnico di B
 - 📖 Libro: [La parola che forma. Etica digitale e Vangelo, nel tempo delle macchine](https://indolfi.github.io/la-parola-che-forma/) (Errata Corrige, 2026)
 - ✉️ Newsletter: [Errori di sistema](https://pierangeloindolfi.substack.com)
 - 💼 LinkedIn: [pierangeloindolfi](https://www.linkedin.com/in/pierangeloindolfi/)
+- 🔬 ResearchGate: [Pierangelo-Indolfi](https://www.researchgate.net/profile/Pierangelo-Indolfi)
+- 🎓 Academia.edu: [PierangeloIndolfi](https://poliba.academia.edu/PierangeloIndolfi)
 - 📝 Blog: [Dìtelo sui tetti](https://suitetti.blogspot.com)
 
 ---
