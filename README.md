@@ -9,6 +9,7 @@ Informatico dal 1975, educatore, autore. Docente a contratto al Politecnico di B
 - 💼 LinkedIn: [pierangeloindolfi](https://www.linkedin.com/in/pierangeloindolfi/)
 - 🔬 ResearchGate: [Pierangelo-Indolfi](https://www.researchgate.net/profile/Pierangelo-Indolfi)
 - 🎓 Academia.edu: [PierangeloIndolfi](https://poliba.academia.edu/PierangeloIndolfi)
+- Social: [Facebook](https://www.facebook.com/pierangelo.indolfi) · [Instagram](https://www.instagram.com/pierangelo.indolfi/) · [X](https://x.com/pierolfi)
 - 📝 Blog: [Dìtelo sui tetti](https://suitetti.blogspot.com)
 
 ---
